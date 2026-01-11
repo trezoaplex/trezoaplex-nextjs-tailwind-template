@@ -1,5 +1,5 @@
 import useUmiStore from "@/store/useUmiStore";
-import { Signer, signerIdentity } from "@metaplex-foundation/umi";
+import { Signer, signerIdentity } from "@trezoaplex-foundation/umi";
 
 const umiWithSigner = (signer: Signer) => {
   const umi = useUmiStore.getState().umi;

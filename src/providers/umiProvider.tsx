@@ -1,8 +1,8 @@
 "use client";
 
 import useUmiStore from "@/store/useUmiStore";
-import { WalletAdapter } from "@solana/wallet-adapter-base";
-import { useWallet } from "@solana/wallet-adapter-react";
+import { WalletAdapter } from "@trezoa/wallet-adapter-base";
+import { useWallet } from "@trezoa/wallet-adapter-react";
 import { useEffect } from "react";
 
 function UmiProvider({ children }: { children: React.ReactNode }) {

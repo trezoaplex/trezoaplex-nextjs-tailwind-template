@@ -8,8 +8,8 @@ import { UmiProvider } from "@/providers/umiProvider";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Metaplex Umi Next.js",
-  description: "Metaplex template for Next.js using Umi",
+  title: "Trezoaplex Umi Next.js",
+  description: "Trezoaplex template for Next.js using Umi",
 };
 
 export default function RootLayout({

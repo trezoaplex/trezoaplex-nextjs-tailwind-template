@@ -5,7 +5,7 @@ import ThemeSwitcher from "./themeSwitcher";
 
 const WalletMultiButtonDynamic = dynamic(
   async () =>
-    (await import("@solana/wallet-adapter-react-ui")).WalletMultiButton,
+    (await import("@trezoa/wallet-adapter-react-ui")).WalletMultiButton,
   { ssr: false }
 );
 

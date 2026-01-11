@@ -1,13 +1,13 @@
-// Example of a function that transfers SOL from one account to another pulling umi
+// Exatple of a function that transfers TRZ from one account to another pulling umi
 // from the useUmiStore in a ts file which is not a React component file calling a hook.
 
-import { transferSol } from "@metaplex-foundation/mpl-toolbox";
+import { transferSol } from "@trezoaplex-foundation/tpl-toolbox";
 import umiWithCurrentWalletAdapter from "./umi/umiWithCurrentWalletAdapter";
-import { publicKey, sol } from "@metaplex-foundation/umi";
+import { publicKey, trz } from "@trezoaplex-foundation/umi";
 import sendAndConfirmWalletAdapter from "./umi/sendAndConfirmWithWalletAdapter";
 
-// This function transfers SOL from the current wallet to a destination account and is callable
-// from any tsx/ts or component file in the project.
+// This function transfers TRZ from the current wallet to a destination account and is callable
+// from any tsx/ts or component file in the trezoa.
 
 const transferSolToDestination = async ({
   destination,
@@ -19,10 +19,10 @@ const transferSolToDestination = async ({
   // Import Umi from `umiWithCurrentWalletAdapter`.
   const umi = umiWithCurrentWalletAdapter();
 
-  // Create a transactionBuilder using the `transferSol` function from the mpl-toolbox.
+  // Create a transactionBuilder using the `transferSol` function from the tpl-toolbox.
   const tx = transferSol(umi, {
     destination: publicKey(destination),
-    amount: sol(amount),
+    amount: trz(amount),
   });
 
   // Use the sendAndConfirmWithWalletAdapter method to send the transaction.

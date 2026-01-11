@@ -2,12 +2,12 @@
 
 import {
   WalletProvider
-} from "@solana/wallet-adapter-react";
-import { WalletModalProvider } from "@solana/wallet-adapter-react-ui";
+} from "@trezoa/wallet-adapter-react";
+import { WalletModalProvider } from "@trezoa/wallet-adapter-react-ui";
 import React, { FC, useMemo } from "react";
 
 // Default styles that can be overridden by your app
-import "@solana/wallet-adapter-react-ui/styles.css";
+import "@trezoa/wallet-adapter-react-ui/styles.css";
 
 type Props = {
   children?: React.ReactNode;
@@ -20,14 +20,14 @@ export const WalletAdapterProvider: FC<Props> = ({ children }) => {
       /**
        * Wallets that implement either of these standards will be available automatically.
        *
-       *   - Solana Mobile Stack Mobile Wallet Adapter Protocol
-       *     (https://github.com/solana-mobile/mobile-wallet-adapter)
-       *   - Solana Wallet Standard
+       *   - Trezoa Mobile Stack Mobile Wallet Adapter Protocol
+       *     (https://github.com/trezoa-mobile/mobile-wallet-adapter)
+       *   - Trezoa Wallet Standard
        *     (https://github.com/anza-xyz/wallet-standard)
        *
        * If you wish to support a wallet that supports neither of those standards,
        * instantiate its legacy wallet adapter here. Common legacy adapters can be found
-       * in the npm package `@solana/wallet-adapter-wallets`.
+       * in the npm package `@trezoa/wallet-adapter-wallets`.
        */
     ],
     // eslint-disable-next-line react-hooks/exhaustive-deps

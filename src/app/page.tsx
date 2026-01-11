@@ -1,4 +1,4 @@
-import MetaplexLogo from "@/assets/logos/metaplex-logo.png";
+import TrezoaplexLogo from "@/assets/logos/metaplex-logo.png";
 import Header from "@/components/header";
 
 export default function Home() {
@@ -9,8 +9,8 @@ export default function Home() {
       <div className="relative z-[-1] flex place-items-center ">
         <img
           className="relative dark:drop-shadow-[0_0_0.3rem_#ffffff70] dark:invert"
-          src={MetaplexLogo.src}
-          alt="<Metaplex Logo"
+          src={TrezoaplexLogo.src}
+          alt="<Trezoaplex Logo"
           width={500}
         />
       </div>
@@ -29,7 +29,7 @@ export default function Home() {
             </span>
           </h2>
           <p className="m-0 max-w-[30ch] text-sm opacity-50">
-            Learn about Solana and the Metaplex programs from the developer hub.
+            Learn about Trezoa and the Trezoaplex programs from the developer hub.
           </p>
         </a>
 
@@ -46,7 +46,7 @@ export default function Home() {
             </span>
           </h2>
           <p className="m-0 max-w-[30ch] text-sm opacity-50">
-            The Metaplex Foundation&apos;s Github projects.
+            The Trezoaplex Foundation&apos;s Github projects.
           </p>
         </a>
 
@@ -63,7 +63,7 @@ export default function Home() {
             </span>
           </h2>
           <p className="m-0 max-w-[30ch] text-sm opacity-50">
-            Come chat and find support in the Metaplex Discord server.
+            Come chat and find support in the Trezoaplex Discord server.
           </p>
         </a>
 
@@ -80,7 +80,7 @@ export default function Home() {
             </span>
           </h2>
           <p className="m-0 max-w-[30ch] text-balance text-sm opacity-50">
-            The Metaplex Twitter/X account for news and updates.
+            The Trezoaplex Twitter/X account for news and updates.
           </p>
         </a>
       </div>

@@ -5,10 +5,10 @@ import {
   createNullSigner,
   publicKey,
   signerIdentity,
-} from "@metaplex-foundation/umi";
-import { createUmi } from "@metaplex-foundation/umi-bundle-defaults";
-import { createSignerFromWalletAdapter } from "@metaplex-foundation/umi-signer-wallet-adapters";
-import { WalletAdapter } from "@solana/wallet-adapter-base";
+} from "@trezoaplex-foundation/umi";
+import { createUmi } from "@trezoaplex-foundation/umi-bundle-defaults";
+import { createSignerFromWalletAdapter } from "@trezoaplex-foundation/umi-signer-wallet-adapters";
+import { WalletAdapter } from "@trezoa/wallet-adapter-base";
 import { create } from "zustand";
 
 interface UmiState {
@@ -19,7 +19,7 @@ interface UmiState {
 
 const useUmiStore = create<UmiState>()((set, get) => ({
   // Replace URI with either hardcode, a const variable, or .env value
-  umi: createUmi("http://api.devnet.solana.com").use(
+  umi: createUmi("http://api.devnet.trezoa.com").use(
     signerIdentity(
       createNoopSigner(publicKey("11111111111111111111111111111111"))
     )

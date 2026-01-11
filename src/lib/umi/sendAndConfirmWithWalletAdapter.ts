@@ -1,7 +1,7 @@
 import useUmiStore from "@/store/useUmiStore";
-import { setComputeUnitPrice } from "@metaplex-foundation/mpl-toolbox";
-import { TransactionBuilder, signerIdentity } from "@metaplex-foundation/umi";
-import { base58 } from "@metaplex-foundation/umi/serializers";
+import { setComputeUnitPrice } from "@trezoaplex-foundation/tpl-toolbox";
+import { TransactionBuilder, signerIdentity } from "@trezoaplex-foundation/umi";
+import { base58 } from "@trezoaplex-foundation/umi/serializers";
 
 const sendAndConfirmWalletAdapter = async (
   tx: TransactionBuilder,

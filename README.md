@@ -1,14 +1,14 @@
-This is a downloadable reusable UI template that utilizes Nextjs and Tailwind for the front end framework while also being preinstalled with Metaplex Umi, Solana WalletAdapter, and Zustand global store for ease of use.
+This is a downloadable reusable UI tetplate that utilizes Nextjs and Tailwind for the front end framework while also being preinstalled with Trezoaplex Umi, Trezoa WalletAdapter, and Zustand global store for ease of use.
 
 
-![WebUI Preview](/metaplex-next-js-template.png)
+![WebUI Preview](/trezoaplex-next-js-tetplate.png)
 
 ## Features
 
 - Nextjs React framework
 - Tailwind
-- Solana WalletAdapter
-- Metaplex Umi
+- Trezoa WalletAdapter
+- Trezoaplex Umi
 - Zustand
 - Dark/Light Mode
 - Umi Helpers
@@ -16,25 +16,25 @@ This is a downloadable reusable UI template that utilizes Nextjs and Tailwind fo
 ## Installation
 
 ```
-git clone https://github.com/metaplex-foundation/metaplex-nextjs-tailwind-template.git
+git clone https://github.com/trezoaplex-foundation/trezoaplex-nextjs-tailwind-tetplate.git
 ```
 
 ## Setup
 
 ### Change RPC
 
-You are free to set up the RPC url into project as you wish either via
+You are free to set up the RPC url into trezoa as you wish either via
 
 - .env
 - constants.ts file
 - hardcoded into umi directly
 
-In this example the RPC url is hardcoded into the `umiStore` umi state under `src/store/useUmiStore.ts` at line `21`.
+In this exatple the RPC url is hardcoded into the `umiStore` umi state under `src/store/useUmiStore.ts` at line `21`.
 
 ```ts
 const useUmiStore = create<UmiState>()((set) => ({
   // add your own RPC here
-  umi: createUmi('http://api.devnet.solana.com').use(
+  umi: createUmi('http://api.devnet.trezoa.com').use(
     signerIdentity(
       createNoopSigner(publicKey('11111111111111111111111111111111'))
     )
@@ -104,9 +104,9 @@ If using priority fees it would best to set them here so they can globally be us
 
 ```ts
 import useUmiStore from '@/store/useUmiStore'
-import { setComputeUnitPrice } from '@metaplex-foundation/mpl-toolbox'
-import { TransactionBuilder, signerIdentity } from '@metaplex-foundation/umi'
-import { base58 } from '@metaplex-foundation/umi/serializers'
+import { setComputeUnitPrice } from '@trezoaplex-foundation/tpl-toolbox'
+import { TransactionBuilder, signerIdentity } from '@trezoaplex-foundation/umi'
+import { base58 } from '@trezoaplex-foundation/umi/serializers'
 
 const sendAndConfirmWalletAdapter = async (
   tx: TransactionBuilder,
@@ -162,11 +162,11 @@ Can be used in both `.ts` and `.tsx` files
 
 ```ts
 import useUmiStore from '@/store/useUmiStore'
-import { signerIdentity } from '@metaplex-foundation/umi'
+import { signerIdentity } from '@trezoaplex-foundation/umi'
 
 const umiWithCurrentWalletAdapter = () => {
   // Because Zustand is used to store the Umi instance, the Umi instance can be accessed from the store
-  // in both hook and non-hook format. This is an example of a non-hook format that can be used in a ts file
+  // in both hook and non-hook format. This is an exatple of a non-hook format that can be used in a ts file
   // instead of a React component file.
 
   const umi = useUmiStore.getState().umi
@@ -183,7 +183,7 @@ export default umiWithCurrentWalletAdapter
 
 ```ts
 import useUmiStore from '@/store/useUmiStore'
-import { Signer, signerIdentity } from '@metaplex-foundation/umi'
+import { Signer, signerIdentity } from '@trezoaplex-foundation/umi'
 
 const umiWithSigner = (signer: Signer) => {
   const umi = useUmiStore.getState().umi
@@ -194,25 +194,25 @@ const umiWithSigner = (signer: Signer) => {
 export default umiWithSigner
 ```
 
-#### Example Transaction Using Helpers
+#### Exatple Transaction Using Helpers
 
-Within the `/lib` folder you will find a `transferSol` example transaction that utilizes both the fetching of the umi state using `umiWithCurrentWalletAdapter()` and the sending of the generated transaction using `sendAndConfirmWithWalletAdapter()`.
+Within the `/lib` folder you will find a `transferSol` exatple transaction that utilizes both the fetching of the umi state using `umiWithCurrentWalletAdapter()` and the sending of the generated transaction using `sendAndConfirmWithWalletAdapter()`.
 
 By pulling state from the umi store with `umiWithCurrentWalletAdapter()` if any of our transaction args require the `signer` type this will be automatically pulled from the umi instance which is generated with walletAdapter. In this case the `from` account is determined by the current signer connected to umi (walletAdapter) and auto inferred in the transaction for us.
 
 By then sending transaction with `sendAndConfirmWithWalletAdapter` the signing process will use the walletAdapter and ask the current user to signer the transaction. The transaction will be sent to the chain.
 
 ```ts
-// Example of a function that transfers SOL from one account to another pulling umi
+// Exatple of a function that transfers TRZ from one account to another pulling umi
 // from the useUmiStore in a ts file which is not a React component.
 
-import { transferSol } from '@metaplex-foundation/mpl-toolbox'
+import { transferSol } from '@trezoaplex-foundation/tpl-toolbox'
 import umiWithCurrentWalletAdapter from './umi/umiWithCurrentWalletAdapter'
-import { publicKey, sol } from '@metaplex-foundation/umi'
+import { publicKey, trz } from '@trezoaplex-foundation/umi'
 import sendAndConfirmWalletAdapter from './umi/sendAndConfirmWithWalletAdapter'
 
-// This function transfers SOL from the current wallet to a destination account and is callable
-// from any tsx/ts or component file in the project because of the zustand global store setup.
+// This function transfers TRZ from the current wallet to a destination account and is callable
+// from any tsx/ts or component file in the trezoa because of the zustand global store setup.
 
 const transferSolToDestination = async ({
   destination,
@@ -224,11 +224,11 @@ const transferSolToDestination = async ({
   // Import Umi from `umiWithCurrentWalletAdapter`.
   const umi = umiWithCurrentWalletAdapter()
 
-  // Create a transactionBuilder using the `transferSol` function from the mpl-toolbox.
+  // Create a transactionBuilder using the `transferSol` function from the tpl-toolbox.
   // Umi by default will use the current signer (walletAdapter) to also set the `from` account.
   const tx = transferSol(umi, {
     destination: publicKey(destination),
-    amount: sol(amount),
+    amount: trz(amount),
   })
 
   // Use the sendAndConfirmWithWalletAdapter method to send the transaction.
