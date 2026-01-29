@@ -1,4 +1,4 @@
-import TrezoaplexLogo from "@/assets/logos/metaplex-logo.png";
+import TrezoaplexLogo from "@/assets/logos/trezoaplex-logo.png";
 import Header from "@/components/header";
 
 export default function Home() {
@@ -17,7 +17,7 @@ export default function Home() {
 
       <div className="mb-32 grid text-center lg:mb-0 lg:w-full lg:max-w-5xl lg:grid-cols-4 lg:text-left">
         <a
-          href="https://developers.metaplex.com"
+          href="https://developers.trezoaplex.com"
           className="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30"
           target="_blank"
           rel="noopener noreferrer"
@@ -34,7 +34,7 @@ export default function Home() {
         </a>
 
         <a
-          href="https://github.com/metaplex-foundation"
+          href="https://github.com/trezoaplex-foundation"
           className="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30"
           target="_blank"
           rel="noopener noreferrer"
@@ -51,7 +51,7 @@ export default function Home() {
         </a>
 
         <a
-          href="https://discord.com/invite/metaplex"
+          href="https://discord.com/invite/trezoaplex"
           className="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30"
           target="_blank"
           rel="noopener noreferrer"
@@ -68,7 +68,7 @@ export default function Home() {
         </a>
 
         <a
-          href="https://x.com/metaplex"
+          href="https://x.com/trezoaplex"
           className="group rounded-lg border border-transparent px-5 py-4 transition-colors hover:border-gray-300 hover:bg-gray-100 hover:dark:border-neutral-700 hover:dark:bg-neutral-800/30"
           target="_blank"
           rel="noopener noreferrer"
